@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You!</title>
+<style>
+  /* Reset and body styling */
+  body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+
+  /* Card container */
+  .card {
+    background-color: #10406D;
+    color: #FFFFFF;
+    padding: 40px 30px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0px 4px 16px rgba(16, 64, 109, 0.2);
+  }
+
+  /* Heading */
+  .card h1 {
+    font-size: 24px;
+    margin-bottom: 16px;
+  }
+
+  /* Coupon styling */
+  .coupon {
+    color: #F15D38;
+    font-size: 28px;
+    font-weight: 900;
+    margin: 20px 0;
+  }
+
+  /* Paragraph */
+  .card p {
+    font-size: 16px;
+    margin: 0;
+  }
+
+  /* Button */
+  .btn {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 12px 24px;
+    background-color: #F15D38;
+    color: #FFFFFF;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .btn:hover {
+    background-color: #d04f2e;
+  }
+
+  /* Responsive */
+  @media (max-width: 480px) {
+    .card {
+      padding: 30px 20px;
+    }
+    .coupon {
+      font-size: 24px;
+    }
+    .card h1 {
+      font-size: 20px;
+    }
+  }
+</style>
+</head>
+<body>
+ 
+<script>
+  // Get name and coupon from URL query parameters
+  const urlParams = new URLSearchParams(window.location.search);
+  const name = urlParams.get('name') || 'Customer';
+  const coupon = urlParams.get('coupon') || 'YOURCOUPONCODE';
+
+  // Display values in HTML
+  document.getElementById('userName').innerText = name;
+  document.getElementById('couponCode').innerText = coupon;
+</script>
+</body>
+</html>
